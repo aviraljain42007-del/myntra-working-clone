@@ -1,5 +1,4 @@
 import Bagitem from "../components/Bagitem";
-import Bagsummary from "../components/bagsummary";
 import { useSelector } from "react-redux";
 import Bagsummary from "../components/bagsummary";
 

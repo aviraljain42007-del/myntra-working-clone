@@ -5,6 +5,10 @@ const itemSlice = createSlice({
     reducers : {
         addInitialItems : (store , action) => {
             return action.payload;
+        },
+          addsingleItems : (store , action) => {
+         store.push(action.payload);
+            
         }
     }
 });

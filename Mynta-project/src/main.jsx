@@ -8,6 +8,7 @@ import Bag from "./routes/Bag.jsx"
 import Home from './routes/Home.jsx'
 import {Provider} from "react-redux"
 import myntrastore from './store/index.js'
+import Addnewitem from './routes/addnewitem.jsx';
 
 const router = createBrowserRouter([
   {
@@ -19,6 +20,9 @@ const router = createBrowserRouter([
       },
       {path : "/bag",
         element : <Bag />
+      },
+      {path : "/additem",
+        element : <Addnewitem />
       }
     ]
   }
